@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Uradni list Republike Slovenije</title>
+    <link>https://www.uradni-list.si</link>
+    <description>
+      Official Gazette of the Republic of Slovenia – laws, regulations, notices and official announcements.
+    </description>
+    <language>sl-SI</language>
+    <generator>GitHub Pages</generator>
+  </channel>
+</rss>
